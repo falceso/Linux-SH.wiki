@@ -30,3 +30,9 @@ MySQL
 
 LetsEncrypt
 `letsencrypt certonly -d {domain} {domain2}` Domain2 not required but is an example to add more domains to a cert.
+
+Pterodactyl Disable 2FA
+```php artisan tinker
+$u = \Pterodactyl\Models\User::where('username', 'yourusernamehere')->first();
+$u->use_totp = false;
+$u->save();```
