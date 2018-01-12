@@ -21,3 +21,11 @@ Helpful Search for String
 Simple Rsync
 `rsync -r --progress {directory|file} {directory2|file2}`
 
+MySQL
+* `mysql -u {user} -h {host}`
+* `CREATE USER '{newuser}'@'{host, recommended to be %}' IDENTIFIED BY '{password}';`
+* `create databases {newdb}`
+* `GRANT ALL PRIVILEGES ON {db}.* TO '{user}'@'{host ,recommended to be %}';`
+* `GRANT ALL PRIVILEGES ON mydb.* TO '{user}'@'{host ,recommended to be %}' WITH GRANT OPTION;` - Used to grant permission to create/delete/edit/update databases/users.
+
+
