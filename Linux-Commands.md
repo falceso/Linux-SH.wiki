@@ -28,4 +28,5 @@ MySQL
 * `GRANT ALL PRIVILEGES ON {db}.* TO '{user}'@'{host ,recommended to be %}';`
 * `GRANT ALL PRIVILEGES ON mydb.* TO '{user}'@'{host ,recommended to be %}' WITH GRANT OPTION;` - Used to grant permission to create/delete/edit/update databases/users.
 
-
+LetsEncrypt
+`letsencrypt certonly -d {domain} {domain2}` Domain2 not required but is an example to add more domains to a cert.
